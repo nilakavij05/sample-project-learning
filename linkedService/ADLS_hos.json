@@ -1,0 +1,10 @@
+{
+	"name": "ADLS_hos",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://caresyncstoragesample.dfs.core.windows.net/"
+		}
+	}
+}
