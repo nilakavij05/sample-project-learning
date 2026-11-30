@@ -1,0 +1,10 @@
+{
+	"name": "ls_keyvalut_sample",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://keyvault-caresync-user.vault.azure.net/"
+		}
+	}
+}
