@@ -1,0 +1,24 @@
+{
+	"name": "LS_sql_datasync",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "caresync-db-sample.database.windows.net",
+			"database": "caresync-db",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "caresync",
+			"password": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "ls_keyvalut_sample",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "master-sql",
+				"secretVersion": "92e083f7a74446e6a64b24160cd4810c"
+			}
+		}
+	}
+}
